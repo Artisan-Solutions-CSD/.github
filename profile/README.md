@@ -9,6 +9,8 @@ We are a specialist Yardi consultancy and a member of the Yardi Independent Cons
 - **Yardi Helpdesk Support:** named account managers and defined SLAs
 - **Report Customization:** custom reports and KPI dashboards built around your portfolio
 - **Data Migration:** legacy-to-Yardi and Yardi-to-Yardi migrations, cleanly and completely
+- **Integrations:** connecting Yardi with the banking, finance and operational systems your business relies on
+- **Yardi Data Connect (YDC) Dashboards:** interactive dashboards that turn your Yardi data into clear insight for leadership and operations
 
 ### Where we work
 
